@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 2026-12-23 — v2.1.6
+
+- Reproducir una playlist o un álbum reemplaza la cola: con ▶, «Aleatorio» o tocando una canción de la lista (arranca desde esa), de lo que había antes no queda nada (tu cola, la lista anterior, lo que agregó la Fila Dinámica ni su «anterior»). Vale para Tus me gusta, Tu Top 50, tus playlists, las guardadas de YouTube, los álbumes y los estantes de un artista. «Agregar a la cola» y «A continuación» siguen conservando lo que había.
+  - Se limpian las tres copias de la cola: la de la app, la guardada en el teléfono (`soundblue:reproductor`) y la del reproductor nativo (las próximas que tiene ExoPlayer), así que al reabrir la app o al usar ⏭ en la notificación no vuelve la cola vieja.
+
 ## 2026-11-17 — v2.1.5
 
 - Modos de ambiente (Rumba, Tomar, Relax):
