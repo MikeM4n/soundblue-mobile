@@ -1,6 +1,6 @@
 {
-  "versionCode": 20105,
-  "versionName": "2.1.5",
-  "apkUrl": "https://github.com/MikeM4n/soundblue-mobile/releases/download/v2.1.5/SoundBlue.apk",
-  "changelog": "Modos al instante (caché de 24 h y botón Actualizar), «Canciones por ritmo» para intercalar géneros y el nuevo Modo Mix Personalizado en Tu biblioteca."
+  "versionCode": 20106,
+  "versionName": "2.1.6",
+  "apkUrl": "https://github.com/MikeM4n/soundblue-mobile/releases/download/v2.1.6/SoundBlue.apk",
+  "changelog": "Reproducir una playlist o un álbum ahora reemplaza la cola: ya no se mezcla con lo que sonaba antes. «Agregar a la cola» sigue conservando lo que había."
 }
