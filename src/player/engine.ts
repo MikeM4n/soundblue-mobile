@@ -66,7 +66,7 @@ interface Step {
 }
 
 /**
- * `replaceQueue`: lo que tocas reemplaza tu cola (Inicio). `genres`: la lista es de un Modo (Tomar): las
+ * `replaceQueue`: lo que tocas reemplaza tu cola (Inicio, playlists y álbumes, Modos, Mix). `genres`: la lista es de un Modo (Tomar): las
  * recomendaciones que siguen son solo de esos géneros, con los artistas de la lista como del género.
  * `ordered`: la lista suena en SU orden (la rotación de ritmos de un Modo): se apaga el aleatorio.
  * `closed`: suenan solo las canciones de la lista (Modo Mix): ni la Fila Dinámica ni el reproductor nativo agregan otras
@@ -250,7 +250,7 @@ export class PlayerEngine {
 
   /**
    * Reproduce una lista (álbum, playlist, búsqueda…) desde `start`. Tu cola se conserva, como en Spotify, salvo con
-   * `replaceQueue` (Inicio: lo que tocas reemplaza la cola). Sin repetidas (mismo videoId): cada canción de la lista
+   * `replaceQueue` (Inicio, playlists y álbumes: lo que tocas reemplaza la cola). Sin repetidas (mismo videoId): cada canción de la lista
    * va una sola vez y no entra la que ya esté en tu cola; la que tocaste sale de tu cola porque suena ya.
    */
   playContext(name: string, tracks: readonly Track[], start = 0, options: PlayOptions = {}): number {

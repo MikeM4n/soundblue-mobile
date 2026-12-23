@@ -50,13 +50,15 @@ export function Collection() {
 
   const count = data.tracks.length
   // Reproducir abre «Sonando ahora» en pantalla completa (antes de reproducir: así el video aparece ya en su sitio).
+  // ▶, aleatorio o tocar una canción ponen a sonar ESTA lista y reemplazan la cola: de lo que había no queda nada (tu
+  // cola, la lista anterior, lo que agregó la Fila Dinámica). «Agregar a la cola» y «A continuación» sí la conservan.
   const play = (index = 0) => {
     open()
-    player.playContext(data.name, data.tracks, index)
+    player.playContext(data.name, data.tracks, index, { replaceQueue: true })
   }
   const shuffle = () => {
     open()
-    player.shuffleContext(data.name, data.tracks)
+    player.shuffleContext(data.name, data.tracks, { replaceQueue: true })
   }
   return (
     <div className="pb-10">

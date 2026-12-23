@@ -62,9 +62,11 @@ export function YtmPage() {
   const isArtist = !!data && data.sections.length > 0 && data.tracks.length === 0
   const isPlaylist = browseId.startsWith('VL')
 
+  // ▶, aleatorio o tocar una canción ponen a sonar esta lista (playlist, álbum o estante del artista) y reemplazan la
+  // cola: de lo que había no queda nada. «Agregar a la cola» y «A continuación» sí la conservan.
   const play = (tracks: readonly Track[], index = 0, name = data?.title ?? '') => {
     open() // primero «Sonando ahora», así el video aparece ya en su sitio
-    player.playContext(name, tracks, index)
+    player.playContext(name, tracks, index, { replaceQueue: true })
   }
 
   return (
@@ -97,7 +99,7 @@ export function YtmPage() {
                   label={`Reproducir ${data.title} en aleatorio`}
                   onClick={() => {
                     open()
-                    player.shuffleContext(data.title, data.tracks)
+                    player.shuffleContext(data.title, data.tracks, { replaceQueue: true })
                   }}
                 >
                   <Shuffle className="size-6" />
